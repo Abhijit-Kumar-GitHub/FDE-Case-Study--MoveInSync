@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-29T09:10:09",
+  "generated_at": "2026-11-30T10:20:36",
   "store": {
     "app_id": "com.moveinsync.ets",
-    "displayed_score_exact": 4.6427,
+    "displayed_score_exact": 4.6428,
     "displayed_score": 4.6,
-    "ratings": 116584,
-    "text_reviews": 23881,
+    "ratings": 116592,
+    "text_reviews": 23882,
     "histogram": {
-      "1": 7428,
+      "1": 7425,
       "2": 862,
-      "3": 1175,
-      "4": 6991,
-      "5": 100122
+      "3": 1174,
+      "4": 6999,
+      "5": 100127
     },
-    "histogram_mean": 4.6428,
+    "histogram_mean": 4.6429,
     "share_1star_lifetime": 0.0637,
     "next_display_threshold": 4.65,
-    "gap_to_threshold": 0.0073,
-    "extra_5star_needed_upper_bound": 2391,
-    "extra_5star_as_share_of_daily_riders": 0.00159,
+    "gap_to_threshold": 0.0072,
+    "extra_5star_needed_upper_bound": 2365,
+    "extra_5star_as_share_of_daily_riders": 0.00158,
     "ratings_per_daily_rider": 0.0777,
     "installs": "1,000,000+",
     "version": "12.23.0",
@@ -32,7 +32,7 @@
       "role": "competitor",
       "score": 4.718,
       "displayed": 4.7,
-      "ratings": 24316,
+      "ratings": 24317,
       "installs": "500,000+",
       "reviews_90d": 20,
       "mean_90d": 3.35,
@@ -45,9 +45,9 @@
       "role": "employee",
       "score": 4.643,
       "displayed": 4.6,
-      "ratings": 116584,
+      "ratings": 116592,
       "installs": "1,000,000+",
-      "reviews_90d": 621,
+      "reviews_90d": 622,
       "mean_90d": 3.86,
       "share_1star_90d": 0.243,
       "reply_rate_90d": 0.003
@@ -56,22 +56,22 @@
       "app_id": "in.iincube.commuter",
       "name": "Safetrax (older app)",
       "role": "competitor",
-      "score": 4.582,
+      "score": 4.572,
       "displayed": 4.6,
-      "ratings": 1514,
+      "ratings": 1520,
       "installs": "50,000+",
       "reviews_90d": 20,
       "mean_90d": 2.45,
       "share_1star_90d": 0.5,
-      "reply_rate_90d": 0.7
+      "reply_rate_90d": 0.65
     },
     {
       "app_id": "com.routematic.employee",
       "name": "Routematic",
       "role": "competitor",
-      "score": 4.337,
+      "score": 4.336,
       "displayed": 4.3,
-      "ratings": 35431,
+      "ratings": 35434,
       "installs": "1,000,000+",
       "reviews_90d": 196,
       "mean_90d": 3.74,
@@ -142,50 +142,50 @@
   ],
   "windows": {
     "last_30d": {
-      "n": 163,
-      "mean": 3.933,
-      "share_1star": 0.2147,
+      "n": 162,
+      "mean": 3.957,
+      "share_1star": 0.2099,
       "share_1star_ci": [
-        0.1586,
-        0.2839
+        0.1543,
+        0.2789
       ],
-      "share_5star": 0.6687,
+      "share_5star": 0.679,
       "dist": {
-        "1": 35,
+        "1": 34,
         "2": 6,
         "3": 3,
-        "4": 10,
-        "5": 109
+        "4": 9,
+        "5": 110
       }
     },
     "last_90d": {
-      "n": 621,
-      "mean": 3.862,
-      "share_1star": 0.2432,
+      "n": 622,
+      "mean": 3.863,
+      "share_1star": 0.2428,
       "share_1star_ci": [
-        0.2111,
-        0.2784
+        0.2107,
+        0.278
       ],
-      "share_5star": 0.6667,
+      "share_5star": 0.6672,
       "dist": {
         "1": 151,
         "2": 18,
         "3": 11,
         "4": 27,
-        "5": 414
+        "5": 415
       }
     },
     "last_365d": {
-      "n": 2769,
-      "mean": 3.854,
-      "share_1star": 0.238,
+      "n": 2768,
+      "mean": 3.855,
+      "share_1star": 0.2377,
       "share_1star_ci": [
-        0.2225,
-        0.2542
+        0.2222,
+        0.2539
       ],
-      "share_5star": 0.6515,
+      "share_5star": 0.6517,
       "dist": {
-        "1": 659,
+        "1": 658,
         "2": 82,
         "3": 67,
         "4": 157,
@@ -193,20 +193,20 @@
       }
     },
     "all": {
-      "n": 24601,
+      "n": 24602,
       "mean": 3.611,
       "share_1star": 0.2608,
       "share_1star_ci": [
         0.2553,
         0.2663
       ],
-      "share_5star": 0.5329,
+      "share_5star": 0.533,
       "dist": {
         "1": 6415,
         "2": 1173,
         "3": 1095,
         "4": 2807,
-        "5": 13111
+        "5": 13112
       }
     },
     "data_end": "2026-11-28",
@@ -1725,11 +1725,11 @@
     },
     {
       "month": "2026-11",
-      "reviews": 150,
-      "mean": 3.907,
-      "share_1star": 0.22,
-      "share_5star": 0.6667,
-      "short_5star": 72,
+      "reviews": 151,
+      "mean": 3.914,
+      "share_1star": 0.2185,
+      "share_5star": 0.6689,
+      "short_5star": 73,
       "reply_rate": 0.0,
       "partial": true
     }
@@ -5382,8 +5382,8 @@
     },
     {
       "date": "2026-11-28",
-      "mean": 3.907,
-      "n": 150
+      "mean": 3.914,
+      "n": 151
     }
   ],
   "versions": {
@@ -7263,14 +7263,14 @@
       },
       {
         "version": "12.22.0",
-        "n": 48,
+        "n": 49,
         "first_seen": "2026-11-08",
-        "last_seen": "2026-11-26",
-        "mean": 4.375,
-        "share_1star": 0.125,
+        "last_seen": "2026-11-28",
+        "mean": 4.388,
+        "share_1star": 0.1224,
         "share_1star_ci": [
-          0.0586,
-          0.247
+          0.0573,
+          0.2424
         ]
       }
     ]
@@ -7314,9 +7314,9 @@
   "visitor_view": {
     "n": 40,
     "mean_top10": 1.9,
-    "mean_top40": 2.17,
+    "mean_top40": 2.1,
     "share_1_2star_top10": 0.8,
-    "share_1_2star_top40": 0.7,
+    "share_1_2star_top40": 0.72,
     "top10": [
       {
         "rank": 1,
@@ -7336,22 +7336,14 @@
       },
       {
         "rank": 3,
-        "score": 4,
-        "date": "2026-10-30",
-        "thumbs": 0,
-        "text": "very efficient and environmentally conscious every staff i have had the pleasure of interacting with was very polite and pleasant. It sucks to set up your pickup location through this app it is really difficult to pin point if you are not at home or in general.",
-        "replied": false
-      },
-      {
-        "rank": 4,
         "score": 1,
         "date": "2026-10-16",
-        "thumbs": 1,
+        "thumbs": 2,
         "text": "Worst app ever to commute, the location of cabs are not updated correctly most of the time, and gets updated at the very last moment, making it very hard to track. Also, the helpline/customer service related to it just totally disaster - I would personally have given them a negative rating if possible, never supportive, just long ongoing unsatisfactory calls and overall making a very bad travel ex",
         "replied": false
       },
       {
-        "rank": 5,
+        "rank": 4,
         "score": 2,
         "date": "2026-10-02",
         "thumbs": 0,
@@ -7359,7 +7351,7 @@
         "replied": false
       },
       {
-        "rank": 6,
+        "rank": 5,
         "score": 1,
         "date": "2026-10-05",
         "thumbs": 0,
@@ -7367,12 +7359,20 @@
         "replied": false
       },
       {
-        "rank": 7,
+        "rank": 6,
         "score": 1,
         "date": "2026-10-15",
         "thumbs": 0,
         "text": "terrible app!!! asking me to rate my ride experience a week ago and can't cancel it. I don't want to rate the driver or my ride experience. If I wanted to I already rated the driver as soon as I get of the van. Now it wont let me navigate to other page to check my booking.",
         "replied": true
+      },
+      {
+        "rank": 7,
+        "score": 4,
+        "date": "2026-10-30",
+        "thumbs": 0,
+        "text": "very efficient and environmentally conscious every staff i have had the pleasure of interacting with was very polite and pleasant. It sucks to set up your pickup location through this app it is really difficult to pin point if you are not at home or in general.",
+        "replied": false
       },
       {
         "rank": 8,
@@ -7385,17 +7385,17 @@
       {
         "rank": 9,
         "score": 1,
-        "date": "2026-09-21",
-        "thumbs": 0,
-        "text": "Move in sync app after every couple of days when I try to use it it shows unable to open as the app was not downloaded from play store which is a fake msg. Hence ever time this happens I have to uninstall it and then reinstall. Need a permanent fix to this problem.",
+        "date": "2026-10-01",
+        "thumbs": 1,
+        "text": "\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4ewho the hell is giving them 5 star \u2b50 rating worst punctuation, my cab has to assign on 2:30 am and it's 3:30 am and still no updates. I called twice to there Customer support they are not receiving the call . i have a lots of abusive words for them. i have edited my feedback because I wasn't able to give them feedback twice I'm Using this worst facility because I don't have my pers",
         "replied": false
       },
       {
         "rank": 10,
         "score": 1,
-        "date": "2026-10-01",
-        "thumbs": 1,
-        "text": "\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4e\ud83d\udc4ewho the hell is giving them 5 star \u2b50 rating worst punctuation, my cab has to assign on 2:30 am and it's 3:30 am and still no updates. I called twice to there Customer support they are not receiving the call . i have a lots of abusive words for them. i have edited my feedback because I wasn't able to give them feedback twice I'm Using this worst facility because I don't have my pers",
+        "date": "2026-10-09",
+        "thumbs": 0,
+        "text": "MoveOutSync doesn't plan commutes; it plans cross-country pilgrimages. The ETA is an abstract joke where a 1-hour delay is considered punctual. The routing algorithm is pure genius: it clubs passengers from two different states into one cab at 8 AM, while empty cabs glide right past us. If you want a free Bharat Darshan tour before reaching office, this is it. Coding isn't for everyone-definitely ",
         "replied": false
       }
     ]
@@ -7403,7 +7403,7 @@
   "hindi": {
     "hi_reviews": 3,
     "since": "2016-10-04",
-    "en_reviews_same_period": 24239,
+    "en_reviews_same_period": 24240,
     "hi_share": 0.0001,
     "hi_mean": 4.0
   },
@@ -7411,10 +7411,10 @@
     "window": {
       "start": "2025-11-28",
       "end": "2026-11-28",
-      "written_reviews": 2769,
-      "reviews_1_2star": 741,
-      "labelled_1_2star": 669,
-      "labelled_total_window": 825,
+      "written_reviews": 2768,
+      "reviews_1_2star": 740,
+      "labelled_1_2star": 668,
+      "labelled_total_window": 824,
       "labelled_total": 1400
     },
     "families": [
@@ -7422,9 +7422,9 @@
         "family": "U",
         "label": "Unclear / vague",
         "mentions": 168,
-        "share_mentions": 0.2511,
+        "share_mentions": 0.2515,
         "primary": 167,
-        "share_primary": 0.2496,
+        "share_primary": 0.25,
         "attribution": {
           "none": 0.768,
           "ops": 0.137,
@@ -7436,9 +7436,9 @@
         "family": "X1",
         "label": "App stability & speed",
         "mentions": 112,
-        "share_mentions": 0.1674,
+        "share_mentions": 0.1677,
         "primary": 95,
-        "share_primary": 0.142,
+        "share_primary": 0.1422,
         "attribution": {
           "app": 0.982,
           "mixed": 0.018
@@ -7448,46 +7448,46 @@
         "family": "J1",
         "label": "Login & home address",
         "mentions": 90,
-        "share_mentions": 0.1345,
+        "share_mentions": 0.1347,
         "primary": 85,
-        "share_primary": 0.1271,
+        "share_primary": 0.1272,
         "attribution": {
           "app": 0.956,
           "mixed": 0.044
         }
       },
       {
-        "family": "J9",
-        "label": "Issue reporting & support",
-        "mentions": 69,
-        "share_mentions": 0.1031,
-        "primary": 37,
-        "share_primary": 0.0553,
-        "attribution": {
-          "ops": 0.464,
-          "app": 0.29,
-          "mixed": 0.246
-        }
-      },
-      {
         "family": "X2",
         "label": "UI & interruptions",
         "mentions": 69,
-        "share_mentions": 0.1031,
+        "share_mentions": 0.1033,
         "primary": 59,
-        "share_primary": 0.0882,
+        "share_primary": 0.0883,
         "attribution": {
           "app": 0.928,
           "mixed": 0.072
         }
       },
       {
+        "family": "J9",
+        "label": "Issue reporting & support",
+        "mentions": 68,
+        "share_mentions": 0.1018,
+        "primary": 37,
+        "share_primary": 0.0554,
+        "attribution": {
+          "ops": 0.471,
+          "app": 0.279,
+          "mixed": 0.25
+        }
+      },
+      {
         "family": "J4",
         "label": "Allocation & routing",
         "mentions": 64,
-        "share_mentions": 0.0957,
+        "share_mentions": 0.0958,
         "primary": 53,
-        "share_primary": 0.0792,
+        "share_primary": 0.0793,
         "attribution": {
           "mixed": 0.797,
           "ops": 0.203
@@ -7497,9 +7497,9 @@
         "family": "J7",
         "label": "Pickup & boarding",
         "mentions": 64,
-        "share_mentions": 0.0957,
+        "share_mentions": 0.0958,
         "primary": 44,
-        "share_primary": 0.0658,
+        "share_primary": 0.0659,
         "attribution": {
           "app": 0.5,
           "ops": 0.344,
@@ -7510,35 +7510,35 @@
       {
         "family": "J3",
         "label": "Self-booking",
-        "mentions": 62,
-        "share_mentions": 0.0927,
+        "mentions": 61,
+        "share_mentions": 0.0913,
         "primary": 52,
-        "share_primary": 0.0777,
+        "share_primary": 0.0778,
         "attribution": {
-          "app": 0.823,
-          "mixed": 0.129,
-          "policy": 0.048
+          "app": 0.82,
+          "mixed": 0.131,
+          "policy": 0.049
         }
       },
       {
         "family": "J6",
         "label": "Live tracking & ETA",
-        "mentions": 61,
-        "share_mentions": 0.0912,
-        "primary": 48,
-        "share_primary": 0.0717,
+        "mentions": 60,
+        "share_mentions": 0.0898,
+        "primary": 47,
+        "share_primary": 0.0704,
         "attribution": {
-          "app": 0.902,
-          "mixed": 0.098
+          "app": 0.9,
+          "mixed": 0.1
         }
       },
       {
         "family": "J5",
         "label": "Notifications",
         "mentions": 30,
-        "share_mentions": 0.0448,
+        "share_mentions": 0.0449,
         "primary": 16,
-        "share_primary": 0.0239,
+        "share_primary": 0.024,
         "attribution": {
           "app": 0.833,
           "mixed": 0.133,
@@ -7549,7 +7549,7 @@
         "family": "J8",
         "label": "Ride & drop",
         "mentions": 16,
-        "share_mentions": 0.0239,
+        "share_mentions": 0.024,
         "primary": 8,
         "share_primary": 0.012,
         "attribution": {
@@ -7585,55 +7585,55 @@
         "code": "U",
         "family": "Unclear / vague",
         "mentions": 168,
-        "share": 0.2511
+        "share": 0.2515
       },
       {
         "code": "X1.crash",
         "family": "App stability & speed",
         "mentions": 85,
-        "share": 0.1271
+        "share": 0.1272
       },
       {
         "code": "J9",
         "family": "Issue reporting & support",
-        "mentions": 69,
-        "share": 0.1031
+        "mentions": 68,
+        "share": 0.1018
       },
       {
         "code": "J6",
         "family": "Live tracking & ETA",
-        "mentions": 61,
-        "share": 0.0912
+        "mentions": 60,
+        "share": 0.0898
       },
       {
         "code": "J1.otp",
         "family": "Login & home address",
         "mentions": 43,
-        "share": 0.0643
+        "share": 0.0644
       },
       {
         "code": "X2.interrupt",
         "family": "UI & interruptions",
         "mentions": 36,
-        "share": 0.0538
+        "share": 0.0539
       },
       {
         "code": "X2.design",
         "family": "UI & interruptions",
         "mentions": 35,
-        "share": 0.0523
+        "share": 0.0524
       },
       {
         "code": "J4.route",
         "family": "Allocation & routing",
         "mentions": 34,
-        "share": 0.0508
+        "share": 0.0509
       },
       {
         "code": "X1.slow",
         "family": "App stability & speed",
         "mentions": 29,
-        "share": 0.0433
+        "share": 0.0434
       },
       {
         "code": "J1.session",
@@ -7675,49 +7675,49 @@
         "code": "J4.alloc",
         "family": "Allocation & routing",
         "mentions": 16,
-        "share": 0.0239
+        "share": 0.024
       },
       {
         "code": "J7.noshow",
         "family": "Pickup & boarding",
         "mentions": 16,
-        "share": 0.0239
+        "share": 0.024
       },
       {
         "code": "J1.other",
         "family": "Login & home address",
         "mentions": 16,
-        "share": 0.0239
+        "share": 0.024
       },
       {
         "code": "J7.board",
         "family": "Pickup & boarding",
         "mentions": 14,
-        "share": 0.0209
+        "share": 0.021
       },
       {
         "code": "J8.driver",
         "family": "Ride & drop",
         "mentions": 14,
-        "share": 0.0209
+        "share": 0.021
       },
       {
         "code": "J3.steps",
         "family": "Self-booking",
         "mentions": 13,
-        "share": 0.0194
+        "share": 0.0195
       },
       {
         "code": "J1.address",
         "family": "Login & home address",
         "mentions": 12,
-        "share": 0.0179
+        "share": 0.018
       },
       {
         "code": "J3.modify",
         "family": "Self-booking",
-        "mentions": 11,
-        "share": 0.0164
+        "mentions": 10,
+        "share": 0.015
       },
       {
         "code": "J3.other",
@@ -7763,7 +7763,7 @@
       }
     ],
     "attribution_1_2star": {
-      "app": 374,
+      "app": 373,
       "none": 133,
       "ops": 84,
       "mixed": 73,
@@ -7771,12 +7771,12 @@
     },
     "attribution_1_2star_specific": {
       "app": 0.723,
-      "mixed": 0.137,
+      "mixed": 0.138,
       "ops": 0.122,
       "policy": 0.01,
       "none": 0.008
     },
-    "share_unclear_1_2star": 0.2496,
+    "share_unclear_1_2star": 0.25,
     "named_failures": {
       "late_cab": {
         "n": 19,
@@ -7784,23 +7784,23 @@
       },
       "cab_late_or_missing": {
         "n": 35,
-        "share": 0.0523
+        "share": 0.0524
       },
       "any_service_issue": {
         "n": 104,
-        "share": 0.1555
+        "share": 0.1557
       },
       "wrong_route": {
         "n": 34,
-        "share": 0.0508
+        "share": 0.0509
       },
       "booking_fails": {
-        "n": 62,
-        "share": 0.0927
+        "n": 61,
+        "share": 0.0913
       },
       "app_glitch": {
         "n": 112,
-        "share": 0.1674
+        "share": 0.1677
       },
       "safety_concern": {
         "n": 17,
@@ -7873,7 +7873,7 @@
         "description": "Forced / repeated trip-rating or review prompts",
         "n_12m": 19,
         "n_12m_1_2star": 16,
-        "share_of_1_2star": 0.0239,
+        "share_of_1_2star": 0.024,
         "quotes": [
           {
             "stars": 1,
@@ -8018,7 +8018,7 @@
       "J3.fail": 24,
       "J3.window": 9,
       "J3.steps": 13,
-      "J3.modify": 11,
+      "J3.modify": 10,
       "J3.other": 9
     },
     "pickup_breakdown": {
@@ -8750,8 +8750,8 @@
       ]
     },
     "impact": {
-      "current_written_mean_12m": 3.854,
-      "written_reviews_12m": 2769,
+      "current_written_mean_12m": 3.855,
+      "written_reviews_12m": 2768,
       "by_family": [
         {
           "family": "X1",
@@ -8787,7 +8787,7 @@
           "delta_mean_30": 0.017,
           "delta_mean_50": 0.028,
           "delta_mean_70": 0.039,
-          "one_star_share_drop_50": 0.0088
+          "one_star_share_drop_50": 0.0089
         },
         {
           "family": "J3",
@@ -8801,11 +8801,11 @@
         {
           "family": "J6",
           "label": "Live tracking & ETA",
-          "primary_1_2star": 48,
-          "delta_mean_30": 0.015,
+          "primary_1_2star": 47,
+          "delta_mean_30": 0.014,
           "delta_mean_50": 0.024,
-          "delta_mean_70": 0.034,
-          "one_star_share_drop_50": 0.007
+          "delta_mean_70": 0.033,
+          "one_star_share_drop_50": 0.0069
         },
         {
           "family": "J7",
