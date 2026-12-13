@@ -670,3 +670,14 @@ date,app_id,score,ratings,reviews,stars_1,stars_2,stars_3,stars_4,stars_5
 2026-12-12,in.smarttransport.emp,3.02,855.0,336.0,307,59,94,94,299
 2026-12-12,com.app.newt.employee,2.815126,4866.0,1741.0,2320,224,214,244,1860
 2026-12-12,com.proficio.commute,2.4950495,613.0,259.0,321,60,18,30,181
+2026-12-13,com.moveinsync.ets,4.6369534,116893.0,23926.0,7603,872,1214,6970,100229
+2026-12-13,com.moveinsync.publictransit,,,,0,0,0,0,0
+2026-12-13,com.moveinsync.driver.dco,3.6666667,69.0,11.0,19,1,4,5,40
+2026-12-13,com.moveinsync.driver.lite,4.27,732.0,113.0,87,29,21,51,540
+2026-12-13,in.mtap.iincube.safetrax.commuter,4.714639,24371.0,1652.0,954,170,331,1958,20953
+2026-12-13,com.routematic.employee,4.339225,35573.0,7255.0,2574,830,2109,6489,23566
+2026-12-13,in.iincube.commuter,4.6242776,1706.0,81.0,78,9,39,216,1360
+2026-12-13,com.agiledge.myatom,3.56,276.0,113.0,82,8,2,35,145
+2026-12-13,in.smarttransport.emp,3.02,855.0,336.0,307,59,94,94,299
+2026-12-13,com.app.newt.employee,2.815126,4866.0,1741.0,2320,224,214,244,1860
+2026-12-13,com.proficio.commute,2.52,614.0,259.0,325,48,18,36,183

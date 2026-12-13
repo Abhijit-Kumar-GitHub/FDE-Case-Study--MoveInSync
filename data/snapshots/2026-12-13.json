@@ -1,0 +1,225 @@
+{
+  "captured_at": "2026-12-13T20:20:55.529737+05:30",
+  "apps": {
+    "com.moveinsync.ets": {
+      "title": "MoveInSync",
+      "score": 4.6369534,
+      "ratings": 116893,
+      "reviews": 23926,
+      "histogram": [
+        7603,
+        872,
+        1214,
+        6970,
+        100229
+      ],
+      "installs": "1,000,000+",
+      "realInstalls": 3328157,
+      "version": "12.24.0",
+      "updated": 1796901548,
+      "released": "Mar 8, 2014",
+      "recentChanges": null,
+      "developer": "MoveInSync: Enabling Hybrid Workplaces"
+    },
+    "com.moveinsync.publictransit": {
+      "title": "TransitInSync",
+      "score": null,
+      "ratings": null,
+      "reviews": null,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "installs": "50+",
+      "realInstalls": 88,
+      "version": "Varies with device",
+      "updated": null,
+      "released": "Sep 27, 2026",
+      "recentChanges": null,
+      "developer": "MoveInSync: Enabling Hybrid Workplaces"
+    },
+    "com.moveinsync.driver.dco": {
+      "title": "MoveInSync - Driver Partner",
+      "score": 3.6666667,
+      "ratings": 69,
+      "reviews": 11,
+      "histogram": [
+        19,
+        1,
+        4,
+        5,
+        40
+      ],
+      "installs": "10,000+",
+      "realInstalls": 25911,
+      "version": "Varies with device",
+      "updated": null,
+      "released": "Feb 27, 2025",
+      "recentChanges": null,
+      "developer": "MoveInSync: Enabling Hybrid Workplaces"
+    },
+    "com.moveinsync.driver.lite": {
+      "title": "Moveinsync Partner - Lite",
+      "score": 4.27,
+      "ratings": 732,
+      "reviews": 113,
+      "histogram": [
+        87,
+        29,
+        21,
+        51,
+        540
+      ],
+      "installs": "100,000+",
+      "realInstalls": 155153,
+      "version": "Varies with device",
+      "updated": null,
+      "released": "Sep 21, 2019",
+      "recentChanges": null,
+      "developer": "MoveInSync: Enabling Hybrid Workplaces"
+    },
+    "in.mtap.iincube.safetrax.commuter": {
+      "title": "Safetrax Commuter",
+      "score": 4.714639,
+      "ratings": 24371,
+      "reviews": 1652,
+      "histogram": [
+        954,
+        170,
+        331,
+        1958,
+        20953
+      ],
+      "installs": "500,000+",
+      "realInstalls": 546077,
+      "version": "2.1.74",
+      "updated": 1778679167,
+      "released": "Jul 8, 2016",
+      "recentChanges": null,
+      "developer": "MTAP Technologies"
+    },
+    "com.routematic.employee": {
+      "title": "Routematic",
+      "score": 4.339225,
+      "ratings": 35573,
+      "reviews": 7255,
+      "histogram": [
+        2574,
+        830,
+        2109,
+        6489,
+        23566
+      ],
+      "installs": "1,000,000+",
+      "realInstalls": 1286895,
+      "version": "7.0.10",
+      "updated": 1796910005,
+      "released": "Oct 8, 2015",
+      "recentChanges": null,
+      "developer": "Routematic"
+    },
+    "in.iincube.commuter": {
+      "title": "Safetrax",
+      "score": 4.6242776,
+      "ratings": 1706,
+      "reviews": 81,
+      "histogram": [
+        78,
+        9,
+        39,
+        216,
+        1360
+      ],
+      "installs": "50,000+",
+      "realInstalls": 59540,
+      "version": "0.0.26",
+      "updated": 1795155474,
+      "released": "Aug 6, 2025",
+      "recentChanges": null,
+      "developer": "MTAP Technologies"
+    },
+    "com.agiledge.myatom": {
+      "title": "NeOffice|Commute",
+      "score": 3.56,
+      "ratings": 276,
+      "reviews": 113,
+      "histogram": [
+        82,
+        8,
+        2,
+        35,
+        145
+      ],
+      "installs": "10,000+",
+      "realInstalls": 34670,
+      "version": "3.6.20",
+      "updated": 1795257536,
+      "released": "Jan 28, 2020",
+      "recentChanges": null,
+      "developer": "Agiledge Process Solutions Pvt Ltd"
+    },
+    "in.smarttransport.emp": {
+      "title": "SMT Employee",
+      "score": 3.02,
+      "ratings": 855,
+      "reviews": 336,
+      "histogram": [
+        307,
+        59,
+        94,
+        94,
+        299
+      ],
+      "installs": "100,000+",
+      "realInstalls": 291549,
+      "version": "5.6.4",
+      "updated": 1795966155,
+      "released": "Jan 20, 2018",
+      "recentChanges": null,
+      "developer": "iCtrlBiz Consulting Pvt Ltd"
+    },
+    "com.app.newt.employee": {
+      "title": "eFmFm - Employee App",
+      "score": 2.815126,
+      "ratings": 4866,
+      "reviews": 1741,
+      "histogram": [
+        2320,
+        224,
+        214,
+        244,
+        1860
+      ],
+      "installs": "100,000+",
+      "realInstalls": 403699,
+      "version": "6.4.32",
+      "updated": 1752689380,
+      "released": "Mar 4, 2016",
+      "recentChanges": null,
+      "developer": "NGFV India Pvt. Ltd."
+    },
+    "com.proficio.commute": {
+      "title": "COMMUTE EMPLOYEE APP",
+      "score": 2.52,
+      "ratings": 614,
+      "reviews": 259,
+      "histogram": [
+        325,
+        48,
+        18,
+        36,
+        183
+      ],
+      "installs": "50,000+",
+      "realInstalls": 75549,
+      "version": "6.5",
+      "updated": 1794984336,
+      "released": "Feb 26, 2018",
+      "recentChanges": null,
+      "developer": "PROFICIO GEOTECHNOLOGIES"
+    }
+  }
+}
