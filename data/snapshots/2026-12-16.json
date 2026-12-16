@@ -1,20 +1,20 @@
 {
-  "captured_at": "2026-12-16T02:15:22.373868+05:30",
+  "captured_at": "2026-12-16T18:15:44.210190+05:30",
   "apps": {
     "com.moveinsync.ets": {
       "title": "MoveInSync",
-      "score": 4.637206,
-      "ratings": 116928,
-      "reviews": 23930,
+      "score": 4.6372375,
+      "ratings": 116941,
+      "reviews": 23934,
       "histogram": [
-        7603,
-        874,
-        1217,
-        6937,
-        100290
+        7607,
+        873,
+        1216,
+        6931,
+        100309
       ],
       "installs": "1,000,000+",
-      "realInstalls": 3328734,
+      "realInstalls": 3332273,
       "version": "12.24.0",
       "updated": 1796901548,
       "released": "Mar 8, 2014",
@@ -54,7 +54,7 @@
         40
       ],
       "installs": "10,000+",
-      "realInstalls": 25935,
+      "realInstalls": 25973,
       "version": "Varies with device",
       "updated": null,
       "released": "Feb 27, 2025",
@@ -63,18 +63,18 @@
     },
     "com.moveinsync.driver.lite": {
       "title": "Moveinsync Partner - Lite",
-      "score": 4.2843137,
-      "ratings": 734,
+      "score": 4.31,
+      "ratings": 735,
       "reviews": 114,
       "histogram": [
-        86,
-        28,
-        21,
-        50,
-        546
+        88,
+        22,
+        22,
+        44,
+        557
       ],
       "installs": "100,000+",
-      "realInstalls": 155582,
+      "realInstalls": 155747,
       "version": "Varies with device",
       "updated": null,
       "released": "Sep 21, 2019",
@@ -83,18 +83,18 @@
     },
     "in.mtap.iincube.safetrax.commuter": {
       "title": "Safetrax Commuter",
-      "score": 4.7149916,
-      "ratings": 24372,
+      "score": 4.7145214,
+      "ratings": 24373,
       "reviews": 1652,
       "histogram": [
-        953,
+        954,
         170,
         331,
-        1956,
-        20958
+        1959,
+        20953
       ],
       "installs": "500,000+",
-      "realInstalls": 546153,
+      "realInstalls": 546257,
       "version": "2.1.74",
       "updated": 1778679167,
       "released": "Jul 8, 2016",
@@ -103,15 +103,15 @@
     },
     "com.routematic.employee": {
       "title": "Routematic",
-      "score": 4.341317,
-      "ratings": 35581,
-      "reviews": 7259,
+      "score": 4.3375998,
+      "ratings": 35590,
+      "reviews": 7262,
       "histogram": [
-        2566,
-        821,
-        2110,
-        6482,
-        23598
+        2600,
+        829,
+        2105,
+        6468,
+        23584
       ],
       "installs": "1,000,000+",
       "realInstalls": 1287336,
@@ -123,18 +123,18 @@
     },
     "in.iincube.commuter": {
       "title": "Safetrax",
-      "score": 4.6484017,
-      "ratings": 1752,
+      "score": 4.6153846,
+      "ratings": 1771,
       "reviews": 83,
       "histogram": [
-        79,
-        7,
-        39,
-        191,
-        1431
+        97,
+        19,
+        29,
+        174,
+        1449
       ],
       "installs": "50,000+",
-      "realInstalls": 59540,
+      "realInstalls": 59702,
       "version": "0.0.26",
       "updated": 1795155474,
       "released": "Aug 6, 2025",
@@ -154,7 +154,7 @@
         146
       ],
       "installs": "10,000+",
-      "realInstalls": 34675,
+      "realInstalls": 34685,
       "version": "3.6.21",
       "updated": 1797068480,
       "released": "Jan 28, 2020",
@@ -174,7 +174,7 @@
         299
       ],
       "installs": "100,000+",
-      "realInstalls": 291677,
+      "realInstalls": 291921,
       "version": "5.6.4",
       "updated": 1795966155,
       "released": "Jan 20, 2018",
@@ -194,7 +194,7 @@
         1860
       ],
       "installs": "100,000+",
-      "realInstalls": 403699,
+      "realInstalls": 403710,
       "version": "6.4.32",
       "updated": 1752689380,
       "released": "Mar 4, 2016",
@@ -204,17 +204,17 @@
     "com.proficio.commute": {
       "title": "COMMUTE EMPLOYEE APP",
       "score": 2.55,
-      "ratings": 615,
+      "ratings": 616,
       "reviews": 260,
       "histogram": [
-        319,
+        320,
         49,
         18,
         42,
-        183
+        184
       ],
       "installs": "50,000+",
-      "realInstalls": 75770,
+      "realInstalls": 75937,
       "version": "6.5",
       "updated": 1794984336,
       "released": "Feb 26, 2018",
