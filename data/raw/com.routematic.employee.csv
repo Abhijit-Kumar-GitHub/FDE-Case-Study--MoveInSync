@@ -1,4 +1,8 @@
 reviewId,content,score,thumbsUpCount,reviewCreatedVersion,appVersion,at,replyContent,repliedAt
+157cf225-b769-4713-b185-d50160b6d26d,latency,3,0,7.0.11,7.0.11,2026-12-16 02:52:29,,
+1fae90ff-c314-4dd9-b82f-648eb4863cf8,app is crashing a lot while tracking the vehicle and while calling the driver. please fix it soon,2,0,7.0.11,7.0.11,2026-12-16 02:32:54,,
+ddd28adf-2046-4ee1-98b4-df98c0201239,poor app. sometimes it malfunctions. too many bugs.,1,0,7.0.11,7.0.11,2026-12-15 22:47:16,,
+9eb80ac0-8f07-4e1a-88cc-161b6b6c976b,ok App,3,0,7.0.10,7.0.10,2026-12-15 13:19:26,,
 f4b5c12f-9c2d-4ba1-9958-eafa71f3dc71,logs out after 30 minutes,2,0,7.0.11,7.0.11,2026-12-15 10:19:19,,
 7aba4590-7920-48d2-b344-b7f0d2bcb961,The new update is the worst. The app is fluctuating.,1,0,7.0.11,7.0.11,2026-12-15 02:13:58,,
 513c3e0e-efc7-4af9-a1ed-1082bcc2f255,easy to track the location,5,0,7.0.11,7.0.11,2026-12-14 01:40:22,,
@@ -2497,6 +2501,3 @@ ecb4fb56-d75b-4b21-aaae-56d55631adfd,I had given a 4 star earlier but the app ke
 edb3cd11-64c3-4a0c-9cf6-883463846498,Real time update not accurate,1,0,6.8.8,6.8.8,2024-12-17 11:52:56,"Hi Adrina, regret the inconvenience. Please ensure that both your device location settings and GPS are enabled to get the real time updates during the trip. For more queries please write to support@nivaata.com from your official email id with details and we'll ensure to look into it with priority. Thanks!",2024-12-18 11:32:08
 be0647f7-7982-4e92-b5fb-f4f12bc3300b,Map is not displaying real time location of vehicle. Pls update this.,2,0,,,2024-12-17 09:47:43,,
 f4c8c597-b491-40ad-8153-0fb8dc4fc9e1,Easy and convenient app to use.,5,0,6.8.9,6.8.9,2024-12-17 08:15:00,,
-5fd5f34b-d605-40fb-89da-204ed78f037a,Great app,5,0,6.8.8,6.8.8,2024-12-16 19:31:38,,
-988a5b98-051e-4ef5-bf20-9a7fc7c0de32,Makes working easy,5,0,6.8.9,6.8.9,2024-12-16 18:03:59,,
-8067fdfe-2337-4f93-8d92-b08285c1486e,Good app,5,0,,,2024-12-16 15:56:45,,
