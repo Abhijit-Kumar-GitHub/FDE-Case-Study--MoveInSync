@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-17T07:38:08",
+  "generated_at": "2026-12-18T06:59:21",
   "store": {
     "app_id": "com.moveinsync.ets",
-    "displayed_score_exact": 4.6375,
+    "displayed_score_exact": 4.6383,
     "displayed_score": 4.6,
-    "ratings": 116960,
-    "text_reviews": 23935,
+    "ratings": 116976,
+    "text_reviews": 23938,
     "histogram": {
-      "1": 7604,
-      "2": 865,
-      "3": 1220,
-      "4": 6937,
-      "5": 100329
+      "1": 7585,
+      "2": 864,
+      "3": 1218,
+      "4": 6929,
+      "5": 100376
     },
-    "histogram_mean": 4.6376,
-    "share_1star_lifetime": 0.065,
+    "histogram_mean": 4.6384,
+    "share_1star_lifetime": 0.0648,
     "next_display_threshold": 4.65,
-    "gap_to_threshold": 0.0125,
-    "extra_5star_needed_upper_bound": 4154,
-    "extra_5star_as_share_of_daily_riders": 0.00277,
+    "gap_to_threshold": 0.0117,
+    "extra_5star_needed_upper_bound": 3877,
+    "extra_5star_as_share_of_daily_riders": 0.00258,
     "ratings_per_daily_rider": 0.078,
     "installs": "1,000,000+",
     "version": "12.24.0",
@@ -30,9 +30,9 @@
       "app_id": "in.mtap.iincube.safetrax.commuter",
       "name": "Safetrax Commuter",
       "role": "competitor",
-      "score": 4.715,
+      "score": 4.717,
       "displayed": 4.7,
-      "ratings": 24374,
+      "ratings": 24380,
       "installs": "500,000+",
       "reviews_90d": 18,
       "mean_90d": 3.61,
@@ -43,22 +43,22 @@
       "app_id": "com.moveinsync.ets",
       "name": "MoveInSync",
       "role": "employee",
-      "score": 4.637,
+      "score": 4.638,
       "displayed": 4.6,
-      "ratings": 116960,
+      "ratings": 116976,
       "installs": "1,000,000+",
-      "reviews_90d": 544,
+      "reviews_90d": 541,
       "mean_90d": 3.82,
-      "share_1star_90d": 0.252,
+      "share_1star_90d": 0.253,
       "reply_rate_90d": 0.004
     },
     {
       "app_id": "in.iincube.commuter",
       "name": "Safetrax (older app)",
       "role": "competitor",
-      "score": 4.601,
+      "score": 4.592,
       "displayed": 4.6,
-      "ratings": 1777,
+      "ratings": 1793,
       "installs": "50,000+",
       "reviews_90d": 24,
       "mean_90d": 2.88,
@@ -71,12 +71,12 @@
       "role": "competitor",
       "score": 4.335,
       "displayed": 4.3,
-      "ratings": 35599,
+      "ratings": 35611,
       "installs": "1,000,000+",
-      "reviews_90d": 170,
-      "mean_90d": 3.69,
-      "share_1star_90d": 0.206,
-      "reply_rate_90d": 0.429
+      "reviews_90d": 168,
+      "mean_90d": 3.71,
+      "share_1star_90d": 0.202,
+      "reply_rate_90d": 0.417
     },
     {
       "app_id": "com.agiledge.myatom",
@@ -95,9 +95,9 @@
       "app_id": "in.smarttransport.emp",
       "name": "SMT Employee",
       "role": "competitor",
-      "score": 3.02,
+      "score": 2.99,
       "displayed": 3.0,
-      "ratings": 854,
+      "ratings": 857,
       "installs": "100,000+",
       "reviews_90d": 21,
       "mean_90d": 1.9,
@@ -121,9 +121,9 @@
       "app_id": "com.proficio.commute",
       "name": "COMMUTE (Proficio)",
       "role": "competitor",
-      "score": 2.55,
-      "displayed": 2.5,
-      "ratings": 616,
+      "score": 2.58,
+      "displayed": 2.6,
+      "ratings": 617,
       "installs": "50,000+",
       "reviews_90d": 6,
       "mean_90d": 1.0,
@@ -143,62 +143,62 @@
   "windows": {
     "last_30d": {
       "n": 127,
-      "mean": 3.858,
+      "mean": 3.882,
       "share_1star": 0.2362,
       "share_1star_ci": [
         0.1708,
         0.3172
       ],
-      "share_5star": 0.6614,
+      "share_5star": 0.6693,
       "dist": {
         "1": 30,
-        "2": 4,
+        "2": 3,
         "3": 4,
         "4": 5,
-        "5": 84
+        "5": 85
       }
     },
     "last_90d": {
-      "n": 544,
-      "mean": 3.818,
-      "share_1star": 0.2518,
+      "n": 541,
+      "mean": 3.817,
+      "share_1star": 0.2532,
       "share_1star_ci": [
-        0.2172,
-        0.29
+        0.2184,
+        0.2915
       ],
-      "share_5star": 0.6544,
+      "share_5star": 0.6543,
       "dist": {
         "1": 137,
-        "2": 17,
+        "2": 16,
         "3": 10,
         "4": 24,
-        "5": 356
+        "5": 354
       }
     },
     "last_365d": {
-      "n": 2706,
+      "n": 2705,
       "mean": 3.853,
-      "share_1star": 0.238,
+      "share_1star": 0.2381,
       "share_1star_ci": [
-        0.2223,
-        0.2544
+        0.2224,
+        0.2545
       ],
-      "share_5star": 0.6508,
+      "share_5star": 0.6506,
       "dist": {
         "1": 644,
         "2": 78,
         "3": 70,
         "4": 153,
-        "5": 1761
+        "5": 1760
       }
     },
     "all": {
-      "n": 24665,
+      "n": 24667,
       "mean": 3.61,
       "share_1star": 0.2609,
       "share_1star_ci": [
         0.2555,
-        0.2665
+        0.2664
       ],
       "share_5star": 0.533,
       "dist": {
@@ -206,7 +206,7 @@
         "2": 1175,
         "3": 1098,
         "4": 2810,
-        "5": 13146
+        "5": 13148
       }
     },
     "data_end": "2026-12-16",
@@ -1735,11 +1735,11 @@
     },
     {
       "month": "2026-12",
-      "reviews": 59,
-      "mean": 3.441,
-      "share_1star": 0.339,
-      "share_5star": 0.5424,
-      "short_5star": 22,
+      "reviews": 61,
+      "mean": 3.492,
+      "share_1star": 0.3279,
+      "share_5star": 0.5574,
+      "short_5star": 23,
       "reply_rate": 0.0,
       "partial": true
     }
@@ -5392,8 +5392,8 @@
     },
     {
       "date": "2026-12-16",
-      "mean": 3.818,
-      "n": 110
+      "mean": 3.839,
+      "n": 112
     }
   ],
   "versions": {
@@ -7298,7 +7298,7 @@
     ]
   },
   "replies": {
-    "reply_rate_all": 0.3974,
+    "reply_rate_all": 0.3973,
     "reply_rate_90d": 0.0037,
     "reply_rate_by_star_90d": {
       "1": 0.0073,
@@ -7425,7 +7425,7 @@
   "hindi": {
     "hi_reviews": 3,
     "since": "2016-10-04",
-    "en_reviews_same_period": 24303,
+    "en_reviews_same_period": 24305,
     "hi_share": 0.0001,
     "hi_mean": 4.0
   },
@@ -7433,10 +7433,10 @@
     "window": {
       "start": "2025-12-16",
       "end": "2026-12-16",
-      "written_reviews": 2706,
+      "written_reviews": 2705,
       "reviews_1_2star": 722,
       "labelled_1_2star": 627,
-      "labelled_total_window": 782,
+      "labelled_total_window": 781,
       "labelled_total": 1400
     },
     "families": [
@@ -8754,15 +8754,15 @@
     },
     "impact": {
       "current_written_mean_12m": 3.853,
-      "written_reviews_12m": 2706,
+      "written_reviews_12m": 2705,
       "by_family": [
         {
           "family": "X1",
           "label": "App stability & speed",
           "primary_1_2star": 91,
-          "delta_mean_30": 0.028,
-          "delta_mean_50": 0.047,
-          "delta_mean_70": 0.066,
+          "delta_mean_30": 0.029,
+          "delta_mean_50": 0.048,
+          "delta_mean_70": 0.067,
           "one_star_share_drop_50": 0.0139
         },
         {
