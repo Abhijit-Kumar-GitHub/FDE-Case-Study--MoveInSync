@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-20T06:54:36",
+  "generated_at": "2026-12-21T07:41:33",
   "store": {
     "app_id": "com.moveinsync.ets",
-    "displayed_score_exact": 4.6395,
+    "displayed_score_exact": 4.6394,
     "displayed_score": 4.6,
-    "ratings": 117026,
-    "text_reviews": 23940,
+    "ratings": 117035,
+    "text_reviews": 23942,
     "histogram": {
-      "1": 7563,
+      "1": 7568,
       "2": 854,
       "3": 1240,
-      "4": 6885,
-      "5": 100479
+      "4": 6879,
+      "5": 100489
     },
-    "histogram_mean": 4.6396,
-    "share_1star_lifetime": 0.0646,
+    "histogram_mean": 4.6395,
+    "share_1star_lifetime": 0.0647,
     "next_display_threshold": 4.65,
-    "gap_to_threshold": 0.0105,
-    "extra_5star_needed_upper_bound": 3491,
-    "extra_5star_as_share_of_daily_riders": 0.00233,
+    "gap_to_threshold": 0.0106,
+    "extra_5star_needed_upper_bound": 3522,
+    "extra_5star_as_share_of_daily_riders": 0.00235,
     "ratings_per_daily_rider": 0.078,
     "installs": "1,000,000+",
     "version": "12.24.0",
@@ -45,20 +45,20 @@
       "role": "employee",
       "score": 4.639,
       "displayed": 4.6,
-      "ratings": 117026,
+      "ratings": 117035,
       "installs": "1,000,000+",
-      "reviews_90d": 523,
-      "mean_90d": 3.82,
-      "share_1star_90d": 0.252,
+      "reviews_90d": 522,
+      "mean_90d": 3.81,
+      "share_1star_90d": 0.255,
       "reply_rate_90d": 0.004
     },
     {
       "app_id": "in.iincube.commuter",
       "name": "Safetrax (older app)",
       "role": "competitor",
-      "score": 4.55,
-      "displayed": 4.5,
-      "ratings": 1816,
+      "score": 4.557,
+      "displayed": 4.6,
+      "ratings": 1819,
       "installs": "50,000+",
       "reviews_90d": 25,
       "mean_90d": 2.72,
@@ -69,14 +69,14 @@
       "app_id": "com.routematic.employee",
       "name": "Routematic",
       "role": "competitor",
-      "score": 4.336,
+      "score": 4.335,
       "displayed": 4.3,
-      "ratings": 35628,
+      "ratings": 35631,
       "installs": "1,000,000+",
-      "reviews_90d": 167,
-      "mean_90d": 3.74,
-      "share_1star_90d": 0.192,
-      "reply_rate_90d": 0.395
+      "reviews_90d": 169,
+      "mean_90d": 3.73,
+      "share_1star_90d": 0.195,
+      "reply_rate_90d": 0.391
     },
     {
       "app_id": "com.agiledge.myatom",
@@ -110,7 +110,7 @@
       "role": "competitor",
       "score": 2.821,
       "displayed": 2.8,
-      "ratings": 4868,
+      "ratings": 4867,
       "installs": "100,000+",
       "reviews_90d": 4,
       "mean_90d": 1.0,
@@ -143,66 +143,66 @@
   "windows": {
     "last_30d": {
       "n": 117,
-      "mean": 3.872,
-      "share_1star": 0.2308,
+      "mean": 3.838,
+      "share_1star": 0.2393,
       "share_1star_ci": [
-        0.1637,
-        0.3149
+        0.1711,
+        0.3241
       ],
-      "share_5star": 0.6581,
+      "share_5star": 0.6496,
       "dist": {
-        "1": 27,
+        "1": 28,
         "2": 3,
         "3": 5,
         "4": 5,
-        "5": 77
+        "5": 76
       }
     },
     "last_90d": {
-      "n": 523,
-      "mean": 3.816,
-      "share_1star": 0.2524,
+      "n": 522,
+      "mean": 3.807,
+      "share_1star": 0.2548,
       "share_1star_ci": [
-        0.2171,
-        0.2913
+        0.2193,
+        0.2939
       ],
-      "share_5star": 0.652,
+      "share_5star": 0.6494,
       "dist": {
-        "1": 132,
+        "1": 133,
         "2": 15,
         "3": 11,
         "4": 24,
-        "5": 341
+        "5": 339
       }
     },
     "last_365d": {
       "n": 2695,
-      "mean": 3.856,
-      "share_1star": 0.2378,
+      "mean": 3.854,
+      "share_1star": 0.2382,
       "share_1star_ci": [
-        0.2222,
-        0.2543
+        0.2225,
+        0.2547
       ],
-      "share_5star": 0.6523,
+      "share_5star": 0.6519,
       "dist": {
-        "1": 641,
+        "1": 642,
         "2": 77,
         "3": 70,
         "4": 149,
-        "5": 1758
+        "5": 1757
       }
     },
     "all": {
-      "n": 24672,
+      "n": 24673,
       "mean": 3.611,
       "share_1star": 0.2609,
       "share_1star_ci": [
-        0.2554,
+        0.2555,
         0.2664
       ],
       "share_5star": 0.5331,
       "dist": {
-        "1": 6436,
+        "1": 6437,
         "2": 1175,
         "3": 1099,
         "4": 2810,
@@ -1735,10 +1735,10 @@
     },
     {
       "month": "2026-12",
-      "reviews": 66,
-      "mean": 3.576,
-      "share_1star": 0.303,
-      "share_5star": 0.5758,
+      "reviews": 67,
+      "mean": 3.537,
+      "share_1star": 0.3134,
+      "share_5star": 0.5672,
       "short_5star": 26,
       "reply_rate": 0.0,
       "partial": true
@@ -5392,8 +5392,8 @@
     },
     {
       "date": "2026-12-19",
-      "mean": 3.832,
-      "n": 101
+      "mean": 3.804,
+      "n": 102
     }
   ],
   "versions": {
@@ -7285,23 +7285,23 @@
       },
       {
         "version": "12.24.0",
-        "n": 50,
+        "n": 51,
         "first_seen": "2026-12-01",
         "last_seen": "2026-12-19",
-        "mean": 3.62,
-        "share_1star": 0.28,
+        "mean": 3.569,
+        "share_1star": 0.2941,
         "share_1star_ci": [
-          0.1747,
-          0.4167
+          0.1871,
+          0.43
         ]
       }
     ]
   },
   "replies": {
-    "reply_rate_all": 0.3973,
+    "reply_rate_all": 0.3972,
     "reply_rate_90d": 0.0038,
     "reply_rate_by_star_90d": {
-      "1": 0.0076,
+      "1": 0.0075,
       "2": 0.0,
       "3": 0.0,
       "4": 0.0,
@@ -7344,7 +7344,7 @@
         "rank": 1,
         "score": 1,
         "date": "2026-12-03",
-        "thumbs": 2,
+        "thumbs": 3,
         "text": "During most of my rides, drivers are continuously talking on their phones throughout the entire journey. Alongside this distraction, I have repeatedly experienced careless driving and a complete lack of lane discipline, which puts passengers at unnecessary risk. \u200bCommuter safety should be a top priority. I urge you to investigate this issue promptly, enforce strict no-phone-usage and road safety p",
         "replied": false
       },
@@ -7425,7 +7425,7 @@
   "hindi": {
     "hi_reviews": 3,
     "since": "2016-10-04",
-    "en_reviews_same_period": 24310,
+    "en_reviews_same_period": 24311,
     "hi_share": 0.0001,
     "hi_mean": 4.0
   },
@@ -7434,7 +7434,7 @@
       "start": "2025-12-19",
       "end": "2026-12-19",
       "written_reviews": 2695,
-      "reviews_1_2star": 718,
+      "reviews_1_2star": 719,
       "labelled_1_2star": 623,
       "labelled_total_window": 774,
       "labelled_total": 1400
@@ -8156,10 +8156,10 @@
     "monthly_release_sensitive": [
       {
         "month": "2024-12",
-        "n": 6,
+        "n": 5,
         "J1.session": 0.0,
-        "J1.otp": 0.167,
-        "X1": 0.167,
+        "J1.otp": 0.0,
+        "X1": 0.2,
         "X2.interrupt": 0.0
       },
       {
@@ -8753,7 +8753,7 @@
       ]
     },
     "impact": {
-      "current_written_mean_12m": 3.856,
+      "current_written_mean_12m": 3.854,
       "written_reviews_12m": 2695,
       "by_family": [
         {
