@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-25T07:56:24",
+  "generated_at": "2026-12-26T07:39:36",
   "store": {
     "app_id": "com.moveinsync.ets",
-    "displayed_score_exact": 4.6393,
+    "displayed_score_exact": 4.6392,
     "displayed_score": 4.6,
-    "ratings": 117117,
+    "ratings": 117134,
     "text_reviews": 23954,
     "histogram": {
       "1": 7574,
-      "2": 852,
-      "3": 1227,
-      "4": 6929,
-      "5": 100529
+      "2": 851,
+      "3": 1225,
+      "4": 6951,
+      "5": 100527
     },
-    "histogram_mean": 4.6394,
+    "histogram_mean": 4.6393,
     "share_1star_lifetime": 0.0647,
     "next_display_threshold": 4.65,
-    "gap_to_threshold": 0.0107,
-    "extra_5star_needed_upper_bound": 3561,
-    "extra_5star_as_share_of_daily_riders": 0.00237,
+    "gap_to_threshold": 0.0108,
+    "extra_5star_needed_upper_bound": 3587,
+    "extra_5star_as_share_of_daily_riders": 0.00239,
     "ratings_per_daily_rider": 0.0781,
     "installs": "1,000,000+",
     "version": "12.25.0",
@@ -30,9 +30,9 @@
       "app_id": "in.mtap.iincube.safetrax.commuter",
       "name": "Safetrax Commuter",
       "role": "competitor",
-      "score": 4.716,
+      "score": 4.717,
       "displayed": 4.7,
-      "ratings": 24393,
+      "ratings": 24394,
       "installs": "500,000+",
       "reviews_90d": 15,
       "mean_90d": 3.6,
@@ -45,20 +45,20 @@
       "role": "employee",
       "score": 4.639,
       "displayed": 4.6,
-      "ratings": 117117,
+      "ratings": 117134,
       "installs": "1,000,000+",
-      "reviews_90d": 485,
-      "mean_90d": 3.83,
-      "share_1star_90d": 0.249,
+      "reviews_90d": 483,
+      "mean_90d": 3.84,
+      "share_1star_90d": 0.248,
       "reply_rate_90d": 0.004
     },
     {
       "app_id": "in.iincube.commuter",
       "name": "Safetrax (older app)",
       "role": "competitor",
-      "score": 4.529,
+      "score": 4.542,
       "displayed": 4.5,
-      "ratings": 1857,
+      "ratings": 1862,
       "installs": "50,000+",
       "reviews_90d": 27,
       "mean_90d": 2.59,
@@ -71,7 +71,7 @@
       "role": "competitor",
       "score": 4.336,
       "displayed": 4.3,
-      "ratings": 35656,
+      "ratings": 35661,
       "installs": "1,000,000+",
       "reviews_90d": 159,
       "mean_90d": 3.76,
@@ -142,58 +142,58 @@
   ],
   "windows": {
     "last_30d": {
-      "n": 107,
-      "mean": 3.748,
-      "share_1star": 0.2617,
+      "n": 102,
+      "mean": 3.696,
+      "share_1star": 0.2745,
       "share_1star_ci": [
-        0.1877,
-        0.3522
+        0.1973,
+        0.3681
       ],
-      "share_5star": 0.6355,
+      "share_5star": 0.6176,
       "dist": {
         "1": 28,
         "2": 3,
-        "3": 5,
-        "4": 3,
-        "5": 68
+        "3": 4,
+        "4": 4,
+        "5": 63
       }
     },
     "last_90d": {
-      "n": 485,
-      "mean": 3.833,
-      "share_1star": 0.2495,
+      "n": 483,
+      "mean": 3.836,
+      "share_1star": 0.2484,
       "share_1star_ci": [
-        0.213,
-        0.2899
+        0.212,
+        0.2889
       ],
-      "share_5star": 0.6577,
+      "share_5star": 0.6584,
       "dist": {
-        "1": 121,
+        "1": 120,
         "2": 13,
         "3": 11,
         "4": 21,
-        "5": 319
+        "5": 318
       }
     },
     "last_365d": {
-      "n": 2682,
-      "mean": 3.855,
-      "share_1star": 0.239,
+      "n": 2679,
+      "mean": 3.853,
+      "share_1star": 0.2396,
       "share_1star_ci": [
-        0.2232,
-        0.2555
+        0.2239,
+        0.2562
       ],
-      "share_5star": 0.6529,
+      "share_5star": 0.6521,
       "dist": {
-        "1": 641,
+        "1": 642,
         "2": 74,
         "3": 68,
         "4": 148,
-        "5": 1751
+        "5": 1747
       }
     },
     "all": {
-      "n": 24687,
+      "n": 24690,
       "mean": 3.611,
       "share_1star": 0.2609,
       "share_1star_ci": [
@@ -202,14 +202,14 @@
       ],
       "share_5star": 0.5332,
       "dist": {
-        "1": 6440,
+        "1": 6441,
         "2": 1175,
         "3": 1099,
-        "4": 2810,
-        "5": 13163
+        "4": 2811,
+        "5": 13164
       }
     },
-    "data_end": "2026-12-24",
+    "data_end": "2026-12-25",
     "data_start": "2014-03-14"
   },
   "monthly": [
@@ -1735,21 +1735,16 @@
     },
     {
       "month": "2026-12",
-      "reviews": 81,
-      "mean": 3.642,
-      "share_1star": 0.2963,
-      "share_5star": 0.6049,
-      "short_5star": 33,
+      "reviews": 84,
+      "mean": 3.631,
+      "share_1star": 0.2976,
+      "share_5star": 0.5952,
+      "short_5star": 34,
       "reply_rate": 0.0,
       "partial": true
     }
   ],
   "rolling_28d": [
-    {
-      "date": "2024-12-25",
-      "mean": 3.879,
-      "n": 198
-    },
     {
       "date": "2024-12-26",
       "mean": 3.838,
@@ -5392,8 +5387,13 @@
     },
     {
       "date": "2026-12-24",
-      "mean": 3.637,
-      "n": 91
+      "mean": 3.624,
+      "n": 93
+    },
+    {
+      "date": "2026-12-25",
+      "mean": 3.6,
+      "n": 90
     }
   ],
   "versions": {
@@ -7105,14 +7105,14 @@
       },
       {
         "version": "12.12.3",
-        "n": 113,
+        "n": 114,
         "first_seen": "2026-05-15",
-        "last_seen": "2026-10-13",
-        "mean": 4.027,
-        "share_1star": 0.2035,
+        "last_seen": "2026-12-25",
+        "mean": 4.026,
+        "share_1star": 0.2018,
         "share_1star_ci": [
-          0.1396,
-          0.2869
+          0.1384,
+          0.2846
         ]
       },
       {
@@ -7336,9 +7336,9 @@
   "visitor_view": {
     "n": 40,
     "mean_top10": 1.8,
-    "mean_top40": 2.27,
+    "mean_top40": 2.17,
     "share_1_2star_top10": 0.8,
-    "share_1_2star_top40": 0.65,
+    "share_1_2star_top40": 0.68,
     "top10": [
       {
         "rank": 1,
@@ -7425,18 +7425,18 @@
   "hindi": {
     "hi_reviews": 3,
     "since": "2016-10-04",
-    "en_reviews_same_period": 24325,
+    "en_reviews_same_period": 24328,
     "hi_share": 0.0001,
     "hi_mean": 4.0
   },
   "themes": {
     "window": {
-      "start": "2025-12-24",
-      "end": "2026-12-24",
-      "written_reviews": 2682,
-      "reviews_1_2star": 715,
+      "start": "2025-12-25",
+      "end": "2026-12-25",
+      "written_reviews": 2679,
+      "reviews_1_2star": 716,
       "labelled_1_2star": 616,
-      "labelled_total_window": 765,
+      "labelled_total_window": 764,
       "labelled_total": 1400
     },
     "families": [
@@ -8156,7 +8156,7 @@
     "monthly_release_sensitive": [
       {
         "month": "2024-12",
-        "n": 2,
+        "n": 1,
         "J1.session": 0.0,
         "J1.otp": 0.0,
         "X1": 0.0,
@@ -8753,8 +8753,8 @@
       ]
     },
     "impact": {
-      "current_written_mean_12m": 3.855,
-      "written_reviews_12m": 2682,
+      "current_written_mean_12m": 3.853,
+      "written_reviews_12m": 2679,
       "by_family": [
         {
           "family": "X1",
@@ -8763,7 +8763,7 @@
           "delta_mean_30": 0.027,
           "delta_mean_50": 0.045,
           "delta_mean_70": 0.063,
-          "one_star_share_drop_50": 0.0132
+          "one_star_share_drop_50": 0.0133
         },
         {
           "family": "J1",
@@ -8781,7 +8781,7 @@
           "delta_mean_30": 0.018,
           "delta_mean_50": 0.03,
           "delta_mean_70": 0.042,
-          "one_star_share_drop_50": 0.0089
+          "one_star_share_drop_50": 0.009
         },
         {
           "family": "J4",
@@ -8790,7 +8790,7 @@
           "delta_mean_30": 0.017,
           "delta_mean_50": 0.028,
           "delta_mean_70": 0.039,
-          "one_star_share_drop_50": 0.0089
+          "one_star_share_drop_50": 0.009
         },
         {
           "family": "J6",
