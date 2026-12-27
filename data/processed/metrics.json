@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-26T07:39:36",
+  "generated_at": "2026-12-27T07:38:02",
   "store": {
     "app_id": "com.moveinsync.ets",
-    "displayed_score_exact": 4.6392,
+    "displayed_score_exact": 4.6391,
     "displayed_score": 4.6,
-    "ratings": 117134,
+    "ratings": 117140,
     "text_reviews": 23954,
     "histogram": {
-      "1": 7574,
-      "2": 851,
-      "3": 1225,
-      "4": 6951,
-      "5": 100527
+      "1": 7557,
+      "2": 855,
+      "3": 1231,
+      "4": 7015,
+      "5": 100478
     },
-    "histogram_mean": 4.6393,
-    "share_1star_lifetime": 0.0647,
+    "histogram_mean": 4.6391,
+    "share_1star_lifetime": 0.0645,
     "next_display_threshold": 4.65,
-    "gap_to_threshold": 0.0108,
-    "extra_5star_needed_upper_bound": 3587,
-    "extra_5star_as_share_of_daily_riders": 0.00239,
+    "gap_to_threshold": 0.0109,
+    "extra_5star_needed_upper_bound": 3636,
+    "extra_5star_as_share_of_daily_riders": 0.00242,
     "ratings_per_daily_rider": 0.0781,
     "installs": "1,000,000+",
     "version": "12.25.0",
@@ -30,9 +30,9 @@
       "app_id": "in.mtap.iincube.safetrax.commuter",
       "name": "Safetrax Commuter",
       "role": "competitor",
-      "score": 4.717,
+      "score": 4.716,
       "displayed": 4.7,
-      "ratings": 24394,
+      "ratings": 24395,
       "installs": "500,000+",
       "reviews_90d": 15,
       "mean_90d": 3.6,
@@ -45,7 +45,7 @@
       "role": "employee",
       "score": 4.639,
       "displayed": 4.6,
-      "ratings": 117134,
+      "ratings": 117140,
       "installs": "1,000,000+",
       "reviews_90d": 483,
       "mean_90d": 3.84,
@@ -56,9 +56,9 @@
       "app_id": "in.iincube.commuter",
       "name": "Safetrax (older app)",
       "role": "competitor",
-      "score": 4.542,
+      "score": 4.544,
       "displayed": 4.5,
-      "ratings": 1862,
+      "ratings": 1863,
       "installs": "50,000+",
       "reviews_90d": 27,
       "mean_90d": 2.59,
@@ -71,7 +71,7 @@
       "role": "competitor",
       "score": 4.336,
       "displayed": 4.3,
-      "ratings": 35661,
+      "ratings": 35664,
       "installs": "1,000,000+",
       "reviews_90d": 159,
       "mean_90d": 3.76,
@@ -7336,24 +7336,24 @@
   "visitor_view": {
     "n": 40,
     "mean_top10": 1.8,
-    "mean_top40": 2.17,
+    "mean_top40": 2.15,
     "share_1_2star_top10": 0.8,
     "share_1_2star_top40": 0.68,
     "top10": [
       {
         "rank": 1,
         "score": 1,
-        "date": "2026-12-03",
-        "thumbs": 3,
-        "text": "During most of my rides, drivers are continuously talking on their phones throughout the entire journey. Alongside this distraction, I have repeatedly experienced careless driving and a complete lack of lane discipline, which puts passengers at unnecessary risk. \u200bCommuter safety should be a top priority. I urge you to investigate this issue promptly, enforce strict no-phone-usage and road safety p",
+        "date": "2026-12-24",
+        "thumbs": 0,
+        "text": "The new feature to hide otp and show only for few seconds is very annoying. They should leave the seat belt check responsibility to the driver and not annoy users by hiding Otp. I am not able to access otp in car because of basement network issues and I am not able to keep it open when I have network because of timeout.",
         "replied": false
       },
       {
         "rank": 2,
         "score": 1,
-        "date": "2026-12-24",
-        "thumbs": 0,
-        "text": "The new feature to hide otp and show only for few seconds is very annoying. They should leave the seat belt check responsibility to the driver and not annoy users by hiding Otp. I am not able to access otp in car because of basement network issues and I am not able to keep it open when I have network because of timeout.",
+        "date": "2026-12-03",
+        "thumbs": 3,
+        "text": "During most of my rides, drivers are continuously talking on their phones throughout the entire journey. Alongside this distraction, I have repeatedly experienced careless driving and a complete lack of lane discipline, which puts passengers at unnecessary risk. \u200bCommuter safety should be a top priority. I urge you to investigate this issue promptly, enforce strict no-phone-usage and road safety p",
         "replied": false
       },
       {
@@ -7366,14 +7366,6 @@
       },
       {
         "rank": 4,
-        "score": 1,
-        "date": "2026-12-07",
-        "thumbs": 3,
-        "text": "After updating the app, I am unable to track my trip. The tracking feature was working fine before the update, but now it seems to have stopped working. Please look into this issue and provide a fix as soon as possible.",
-        "replied": false
-      },
-      {
-        "rank": 5,
         "score": 2,
         "date": "2026-11-05",
         "thumbs": 2,
@@ -7381,7 +7373,7 @@
         "replied": false
       },
       {
-        "rank": 6,
+        "rank": 5,
         "score": 1,
         "date": "2026-10-15",
         "thumbs": 3,
@@ -7389,7 +7381,7 @@
         "replied": true
       },
       {
-        "rank": 7,
+        "rank": 6,
         "score": 4,
         "date": "2026-10-30",
         "thumbs": 0,
@@ -7397,7 +7389,7 @@
         "replied": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "score": 5,
         "date": "2026-10-15",
         "thumbs": 4,
@@ -7405,19 +7397,27 @@
         "replied": false
       },
       {
+        "rank": 8,
+        "score": 1,
+        "date": "2026-10-27",
+        "thumbs": 1,
+        "text": "Every time it asks for permission for terms and conditions. several instances it won't allow booking. Last three days raising quarries to issue with booking shuttle for next week. Thousands of employees facing problems still no notification not response.",
+        "replied": false
+      },
+      {
         "rank": 9,
         "score": 1,
-        "date": "2026-12-13",
+        "date": "2026-10-28",
         "thumbs": 1,
-        "text": "I\u2019ve never seen such a pathetic app. The cab arrives way earlier than the scheduled time, and on top of that, the drivers don't listen, refuse to wait, and leave before the scheduled time.",
+        "text": "worst app.. after logging in it asks for authentication.. by the time i open authenticator and come back to move in sync.. the app gets error and have to login from first.. this is happening for more than 10times and still i am. unable to open the app",
         "replied": false
       },
       {
         "rank": 10,
         "score": 1,
-        "date": "2026-12-09",
-        "thumbs": 1,
-        "text": "Unstable app. Keeps crashing on both Android and iPhone. Sometimes logs me out automatically and does not open even when I have full internet connectivity.",
+        "date": "2026-11-18",
+        "thumbs": 4,
+        "text": "application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",
         "replied": false
       }
     ]
