@@ -1,6 +1,6 @@
 # How are our Play Store ratings? — 25 Dec 2026
 
-**Store rating (India): 4.639★ — shows 4.6** (unchanged since 2026-12-26) · 117,140 ratings · 0.011 away from showing 4.7
+**Store rating (India): 4.639★ — shows 4.6** (unchanged since 2026-12-27) · 117,144 ratings · 0.011 away from showing 4.7
 
 - **Last 7 days:** 20 written reviews, average 3.95★, 25% one-star (prior 4 weeks: 3.85★, 23% one-star).
 - **Top complaint themes (1–2★, last 28 days):** Login & home address (5), Live tracking & ETA (4), Pickup & boarding (3), UI & interruptions (3).
