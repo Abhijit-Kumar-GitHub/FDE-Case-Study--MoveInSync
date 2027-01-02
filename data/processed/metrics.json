@@ -1,24 +1,24 @@
 {
-  "generated_at": "2027-01-01T08:47:12",
+  "generated_at": "2027-01-02T08:11:25",
   "store": {
     "app_id": "com.moveinsync.ets",
-    "displayed_score_exact": 4.6383,
+    "displayed_score_exact": 4.6387,
     "displayed_score": 4.6,
-    "ratings": 117193,
-    "text_reviews": 23963,
+    "ratings": 117199,
+    "text_reviews": 23965,
     "histogram": {
-      "1": 7568,
-      "2": 862,
-      "3": 1236,
-      "4": 7049,
-      "5": 100473
+      "1": 7549,
+      "2": 866,
+      "3": 1253,
+      "4": 7038,
+      "5": 100489
     },
-    "histogram_mean": 4.6384,
-    "share_1star_lifetime": 0.0646,
+    "histogram_mean": 4.6387,
+    "share_1star_lifetime": 0.0644,
     "next_display_threshold": 4.65,
-    "gap_to_threshold": 0.0117,
-    "extra_5star_needed_upper_bound": 3895,
-    "extra_5star_as_share_of_daily_riders": 0.0026,
+    "gap_to_threshold": 0.0113,
+    "extra_5star_needed_upper_bound": 3771,
+    "extra_5star_as_share_of_daily_riders": 0.00251,
     "ratings_per_daily_rider": 0.0781,
     "installs": "1,000,000+",
     "version": "12.25.0",
@@ -30,9 +30,9 @@
       "app_id": "in.mtap.iincube.safetrax.commuter",
       "name": "Safetrax Commuter",
       "role": "competitor",
-      "score": 4.717,
+      "score": 4.718,
       "displayed": 4.7,
-      "ratings": 24409,
+      "ratings": 24410,
       "installs": "500,000+",
       "reviews_90d": 11,
       "mean_90d": 3.55,
@@ -43,22 +43,22 @@
       "app_id": "com.moveinsync.ets",
       "name": "MoveInSync",
       "role": "employee",
-      "score": 4.638,
+      "score": 4.639,
       "displayed": 4.6,
-      "ratings": 117193,
+      "ratings": 117199,
       "installs": "1,000,000+",
-      "reviews_90d": 462,
-      "mean_90d": 3.83,
-      "share_1star_90d": 0.245,
+      "reviews_90d": 459,
+      "mean_90d": 3.84,
+      "share_1star_90d": 0.242,
       "reply_rate_90d": 0.002
     },
     {
       "app_id": "in.iincube.commuter",
       "name": "Safetrax (older app)",
       "role": "competitor",
-      "score": 4.515,
+      "score": 4.51,
       "displayed": 4.5,
-      "ratings": 1901,
+      "ratings": 1903,
       "installs": "50,000+",
       "reviews_90d": 28,
       "mean_90d": 2.79,
@@ -69,14 +69,14 @@
       "app_id": "com.routematic.employee",
       "name": "Routematic",
       "role": "competitor",
-      "score": 4.336,
+      "score": 4.333,
       "displayed": 4.3,
-      "ratings": 35699,
+      "ratings": 35702,
       "installs": "1,000,000+",
-      "reviews_90d": 156,
-      "mean_90d": 3.73,
-      "share_1star_90d": 0.199,
-      "reply_rate_90d": 0.276
+      "reviews_90d": 157,
+      "mean_90d": 3.7,
+      "share_1star_90d": 0.204,
+      "reply_rate_90d": 0.268
     },
     {
       "app_id": "com.agiledge.myatom",
@@ -142,63 +142,63 @@
   ],
   "windows": {
     "last_30d": {
-      "n": 94,
-      "mean": 3.617,
-      "share_1star": 0.2872,
+      "n": 92,
+      "mean": 3.717,
+      "share_1star": 0.2609,
       "share_1star_ci": [
-        0.2055,
-        0.3856
+        0.182,
+        0.3589
       ],
-      "share_5star": 0.5851,
+      "share_5star": 0.6087,
       "dist": {
-        "1": 27,
+        "1": 24,
         "2": 3,
         "3": 4,
         "4": 5,
-        "5": 55
+        "5": 56
       }
     },
     "last_90d": {
-      "n": 462,
-      "mean": 3.833,
-      "share_1star": 0.2446,
+      "n": 459,
+      "mean": 3.843,
+      "share_1star": 0.2418,
       "share_1star_ci": [
-        0.2076,
-        0.2858
+        0.2049,
+        0.283
       ],
-      "share_5star": 0.6558,
+      "share_5star": 0.658,
       "dist": {
-        "1": 113,
+        "1": 111,
         "2": 15,
         "3": 11,
         "4": 20,
-        "5": 303
+        "5": 302
       }
     },
     "last_365d": {
-      "n": 2670,
-      "mean": 3.849,
-      "share_1star": 0.2404,
+      "n": 2668,
+      "mean": 3.848,
+      "share_1star": 0.2406,
       "share_1star_ci": [
-        0.2246,
-        0.257
+        0.2248,
+        0.2572
       ],
-      "share_5star": 0.6513,
+      "share_5star": 0.651,
       "dist": {
         "1": 642,
         "2": 75,
         "3": 67,
         "4": 147,
-        "5": 1739
+        "5": 1737
       }
     },
     "all": {
-      "n": 24700,
+      "n": 24702,
       "mean": 3.611,
-      "share_1star": 0.2609,
+      "share_1star": 0.2608,
       "share_1star_ci": [
         0.2554,
-        0.2664
+        0.2663
       ],
       "share_5star": 0.5332,
       "dist": {
@@ -206,10 +206,10 @@
         "2": 1177,
         "3": 1099,
         "4": 2812,
-        "5": 13169
+        "5": 13171
       }
     },
-    "data_end": "2026-12-30",
+    "data_end": "2026-12-31",
     "data_start": "2014-03-14"
   },
   "monthly": [
@@ -1735,21 +1735,16 @@
     },
     {
       "month": "2026-12",
-      "reviews": 94,
-      "mean": 3.617,
-      "share_1star": 0.2872,
-      "share_5star": 0.5851,
-      "short_5star": 35,
+      "reviews": 96,
+      "mean": 3.646,
+      "share_1star": 0.2812,
+      "share_5star": 0.5938,
+      "short_5star": 37,
       "reply_rate": 0.0,
-      "partial": true
+      "partial": false
     }
   ],
   "rolling_28d": [
-    {
-      "date": "2024-12-31",
-      "mean": 3.777,
-      "n": 188
-    },
     {
       "date": "2025-01-01",
       "mean": 3.812,
@@ -5394,6 +5389,11 @@
       "date": "2026-12-30",
       "mean": 3.762,
       "n": 84
+    },
+    {
+      "date": "2026-12-31",
+      "mean": 3.8,
+      "n": 80
     }
   ],
   "versions": {
@@ -7301,7 +7301,7 @@
     "reply_rate_all": 0.3968,
     "reply_rate_90d": 0.0022,
     "reply_rate_by_star_90d": {
-      "1": 0.0088,
+      "1": 0.009,
       "2": 0.0,
       "3": 0.0,
       "4": 0.0,
@@ -7336,7 +7336,7 @@
   "visitor_view": {
     "n": 40,
     "mean_top10": 1.8,
-    "mean_top40": 2.17,
+    "mean_top40": 2.15,
     "share_1_2star_top10": 0.8,
     "share_1_2star_top40": 0.68,
     "top10": [
@@ -7358,14 +7358,6 @@
       },
       {
         "rank": 3,
-        "score": 1,
-        "date": "2026-12-02",
-        "thumbs": 2,
-        "text": "for an app with a million+ downloads it runs slower than a game made by a solo developer running on user donations with servers heated up. in fact I think move-in sync might be more unresponsive and slow than Zombies in plants vs zombies attacked by a snow pea with an iceberg lettuce spammed every 15 seconds.",
-        "replied": false
-      },
-      {
-        "rank": 4,
         "score": 2,
         "date": "2026-11-05",
         "thumbs": 2,
@@ -7373,7 +7365,7 @@
         "replied": false
       },
       {
-        "rank": 5,
+        "rank": 4,
         "score": 1,
         "date": "2026-10-15",
         "thumbs": 3,
@@ -7381,7 +7373,7 @@
         "replied": true
       },
       {
-        "rank": 6,
+        "rank": 5,
         "score": 4,
         "date": "2026-10-30",
         "thumbs": 0,
@@ -7389,11 +7381,19 @@
         "replied": false
       },
       {
-        "rank": 7,
+        "rank": 6,
         "score": 5,
         "date": "2026-10-15",
         "thumbs": 4,
         "text": "sometimes I'm not able to confirm safe reach, if I don't click on notification, it won't pop up again. but very thankful to app and it's notification. tells me to check my cab details and reminds me a cab is scheduled. forgot to cancel cab and the notification reminded me thanks devs",
+        "replied": false
+      },
+      {
+        "rank": 7,
+        "score": 1,
+        "date": "2026-12-02",
+        "thumbs": 2,
+        "text": "for an app with a million+ downloads it runs slower than a game made by a solo developer running on user donations with servers heated up. in fact I think move-in sync might be more unresponsive and slow than Zombies in plants vs zombies attacked by a snow pea with an iceberg lettuce spammed every 15 seconds.",
         "replied": false
       },
       {
@@ -7425,15 +7425,15 @@
   "hindi": {
     "hi_reviews": 3,
     "since": "2016-10-04",
-    "en_reviews_same_period": 24338,
+    "en_reviews_same_period": 24340,
     "hi_share": 0.0001,
     "hi_mean": 4.0
   },
   "themes": {
     "window": {
-      "start": "2025-12-30",
-      "end": "2026-12-30",
-      "written_reviews": 2670,
+      "start": "2025-12-31",
+      "end": "2026-12-31",
+      "written_reviews": 2668,
       "reviews_1_2star": 717,
       "labelled_1_2star": 613,
       "labelled_total_window": 760,
@@ -8745,8 +8745,8 @@
       ]
     },
     "impact": {
-      "current_written_mean_12m": 3.849,
-      "written_reviews_12m": 2670,
+      "current_written_mean_12m": 3.848,
+      "written_reviews_12m": 2668,
       "by_family": [
         {
           "family": "X1",
